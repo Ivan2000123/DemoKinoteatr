@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="darkknight.jpg" />
+    <None Remove="godfather.jpg" />
+    <None Remove="inception.jpg" />
+    <None Remove="Interstellar.jpg" />
+    <None Remove="matrix.jpg" />
+    <None Remove="parasite.jpg" />
+    <None Remove="picture.png" />
+    <None Remove="shawshank.jpg" />
+    <None Remove="titanic.jpg" />
+    <None Remove=" forrest.jpg" />
+    <None Remove=" forrest.jpg" />
+    <None Remove=" forrest.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.12" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.12" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.12">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="darkknight.jpg" />
+    <Resource Include="godfather.jpg" />
+    <Resource Include="inception.jpg" />
+    <Resource Include="Interstellar.jpg" />
+    <Resource Include="matrix.jpg" />
+    <Resource Include="parasite.jpg" />
+    <Resource Include="picture.png" />
+    <Resource Include="shawshank.jpg" />
+    <Resource Include="titanic.jpg" />
+  </ItemGroup>
+
+</Project>
